@@ -6,3 +6,10 @@ __pycache__/
 .vscode/
 app/image/*.png
 outputs/*.png
+
+# Fichiers générés et traces
+*.stackdump
+outputs/
+prompt_preview.json
+semantic_catalog.json
+semantic_context.txt
